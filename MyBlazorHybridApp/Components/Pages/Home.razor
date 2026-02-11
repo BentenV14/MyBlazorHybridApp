@@ -1,0 +1,71 @@
+﻿@page "/"
+
+<MudContainer MaxWidth="MaxWidth.False" Class="pa-6 mt-10">
+    <MudPaper Elevation="0" Class="pa-6 rounded-xl" Style="background: linear-gradient(135deg, #5b2cff 0%, #8c4bff 40%, #32c5ff 100%); color: white;">
+        <MudGrid AlignItems="AlignItems.Center" Justify="Justify.SpaceBetween">
+            <MudItem xs="12" md="7">
+                <MudText Typo="Typo.h4" Class="mb-2">Welcome to MyBlazorHybridApp</MudText>
+                <MudText Typo="Typo.subtitle1" Class="mb-4">Build fast, modern UI with .NET MAUI + MudBlazor.</MudText>
+                <MudStack Row="true" Spacing="2">
+                    <MudButton Variant="Variant.Filled" Color="Color.Primary" Size="Size.Large">Get Started</MudButton>
+                    <MudButton Variant="Variant.Outlined" Color="Color.Secondary" Size="Size.Large" Class="mud-theme-light">View Docs</MudButton>
+                </MudStack>
+            </MudItem>
+        </MudGrid>
+    </MudPaper>
+
+    <MudGrid Class="mt-6" Spacing="3">
+        <MudItem xs="12" md="4">
+            <MudPaper Class="pa-4 rounded-xl" Elevation="2">
+                <MudText Typo="Typo.h6" Class="mb-1">Fast to build</MudText>
+                <MudText Typo="Typo.body2" Color="Color.Secondary">Composable components and consistent theming.</MudText>
+                <MudDivider Class="my-3" />
+                <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1">
+                    <MudIcon Icon="@Icons.Material.Filled.Bolt" Color="Color.Primary" />
+                    <MudText Typo="Typo.body2">Production-ready UI</MudText>
+                </MudStack>
+            </MudPaper>
+        </MudItem>
+        <MudItem xs="12" md="4">
+            <MudPaper Class="pa-4 rounded-xl" Elevation="2">
+                <MudText Typo="Typo.h6" Class="mb-1">Modern design</MudText>
+                <MudText Typo="Typo.body2" Color="Color.Secondary">Material design with crisp typography.</MudText>
+                <MudDivider Class="my-3" />
+                <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1">
+                    <MudIcon Icon="@Icons.Material.Filled.Palette" Color="Color.Primary" />
+                    <MudText Typo="Typo.body2">Themed layouts</MudText>
+                </MudStack>
+            </MudPaper>
+        </MudItem>
+        <MudItem xs="12" md="4">
+            <MudPaper Class="pa-4 rounded-xl" Elevation="2">
+                <MudText Typo="Typo.h6" Class="mb-1">Built for MAUI</MudText>
+                <MudText Typo="Typo.body2" Color="Color.Secondary">Smooth hybrid experience on mobile.</MudText>
+                <MudDivider Class="my-3" />
+                <MudStack Row="true" AlignItems="AlignItems.Center" Spacing="1">
+                    <MudIcon Icon="@Icons.Material.Filled.PhoneIphone" Color="Color.Primary" />
+                    <MudText Typo="Typo.body2">Mobile first</MudText>
+                </MudStack>
+            </MudPaper>
+        </MudItem>
+    </MudGrid>
+
+    <MudPaper Class="mt-6 mb-5 pa-4 rounded-xl" Elevation="1">
+        <MudGrid AlignItems="AlignItems.Center">
+            <MudItem xs="12" md="8">
+                <MudText Typo="Typo.h5">Try interactive components</MudText>
+                <MudText Typo="Typo.body2" Color="Color.Secondary">A quick taste of chips, progress, and rating.</MudText>
+            </MudItem>
+            <MudItem xs="12" md="4" Class="text-right">
+                <MudButton Variant="Variant.Filled" Color="Color.Success">Launch Demo</MudButton>
+            </MudItem>
+        </MudGrid>
+        <MudStack Row="true" Spacing="2" Class="mt-4" AlignItems="AlignItems.Center" Wrap="Wrap.Wrap">
+            <MudChip T="string" Color="Color.Primary" Variant="Variant.Filled">MAUI</MudChip>
+            <MudChip T="string" Color="Color.Secondary" Variant="Variant.Outlined">MudBlazor</MudChip>
+            <MudChip T="string" Color="Color.Info" Variant="Variant.Filled">Hybrid</MudChip>
+            <MudProgressLinear Value="72" Color="Color.Primary" Class="flex-grow-1" />
+            <MudRating Value="4" MaxValue="5" />
+        </MudStack>
+    </MudPaper>
+</MudContainer>
